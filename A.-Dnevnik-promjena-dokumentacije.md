@@ -1,8 +1,10 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+| Rev.   | Opis promjene/dodatka             |  Autori       | Datum       |
+| ----   |:--------------------------------- |:------------- |:----------- |
+|  0.1   | Napravljen predložak              | Fran Ogrinšak | 19.10.2024. |
+|  0.2.1 | Dodani funkcionalni zahtjevi      | Fran Ogrinšak | 24.10.2024. |
+|  0.2.2 | Dodani nefunkcionalni zahtjevi    | Filip Šturlić | 24.10.2024. |
+|  0.3.1 | Dodani dijagrami obrazaca uporabe | Filip Šturlić | 31.10.2024. |
+|  0.3.2 | Dodan opis arhitekture            | Filip Šturlić | 31.10.2024. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
