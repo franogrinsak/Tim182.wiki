@@ -5,6 +5,7 @@
 |  0.2.2 | Dodani nefunkcionalni zahtjevi    | Filip Šturlić | 24.10.2024. |
 |  0.3.1 | Dodani dijagrami obrazaca uporabe | Filip Šturlić | 31.10.2024. |
 |  0.3.2 | Dodan opis arhitekture            | Filip Šturlić | 31.10.2024. |
+|  1.1   | Dodan opis projektnog zadatka     | Filip Šturlić | 12.11.2024. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
