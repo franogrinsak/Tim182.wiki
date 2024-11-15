@@ -4,7 +4,6 @@
 
 ##### Grupa: <G18.2>
 ##### Tim: Tim182
->kao na Readme.md
 ##### Nastavnik: Vlado Sruk
 
 
