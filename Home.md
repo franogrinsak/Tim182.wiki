@@ -1,11 +1,4 @@
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
-> 
-
-# Programsko inženjerstvo ak.god 2023./2024
+# Programsko inženjerstvo ak. god. 2024./2025.
 
 # PlayPadel
 
