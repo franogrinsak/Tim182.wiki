@@ -14,7 +14,7 @@
 |  0.7.1 | Ažuriran Opis projektnog zadatka    | Filip Šturlić | 15.11.2024. |
 |  0.7.2 | Ažuriran Opis arhitekture    | Filip Šturlić | 15.11.2024. |
 |  0.7.3 | Ažurirani Sekvencijski dijagrami | Filip Šturlić | 15.11.2024. |
-|  0.7.4 | Ažuriran Opis arhitekture    | Filip Šturlić | 15.11.2024. |
+|  0.7.4 | Ažurirani NF zahtjevi   | Filip Šturlić | 13.11.2024. |
 |  0.7.5 | Ažurirani dijagrami obrazaca uporabe i obrasci uporabe | Fran Ogrinšak | 15.11.2024. |
 |  0.7.6 | Dodan dijagram razreda | Filip Šturlić | 15.11.2024. |
 
