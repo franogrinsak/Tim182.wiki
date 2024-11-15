@@ -17,6 +17,7 @@
 |  0.7.4 | Ažurirani NF zahtjevi   | Filip Šturlić | 13.11.2024. |
 |  0.7.5 | Ažurirani dijagrami obrazaca uporabe i obrasci uporabe | Fran Ogrinšak | 15.11.2024. |
 |  0.7.6 | Dodan dijagram razreda | Filip Šturlić | 15.11.2024. |
+|  0.7.7 | Ažurirani dijagrami razreda | Filip Šturlić | 15.11.2024. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
