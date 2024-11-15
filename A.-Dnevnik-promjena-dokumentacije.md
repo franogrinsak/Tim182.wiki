@@ -18,6 +18,7 @@
 |  0.7.5 | Dodan dijagram razreda | Filip Šturlić | 15.11.2024. |
 |  0.7.6 | Ažurirani dijagrami razreda | Filip Šturlić | 15.11.2024. |
 |  0.7.7 | Ažurirani dijagrami obrazaca uporabe i obrasci uporabe | Fran Ogrinšak | 15.11.2024. |
+|  1.0 | Ažuriran prikaz aktivnosti grupe za kraj 1. revizije | Fran Ogrinšak | 15.11.2024. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
