@@ -19,6 +19,7 @@
 |  0.7.6 | Ažurirani dijagrami razreda | Filip Šturlić | 15.11.2024. |
 |  0.7.7 | Ažurirani dijagrami obrazaca uporabe i obrasci uporabe | Fran Ogrinšak | 15.11.2024. |
 |  1.0 | Ažuriran prikaz aktivnosti grupe za kraj 1. revizije | Fran Ogrinšak | 15.11.2024. |
+| 1.1 | Usklađivanje predloška dokumentacije za 2. reviziju | Filip Šturlić | 2.1.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
