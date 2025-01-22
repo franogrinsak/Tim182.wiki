@@ -25,6 +25,9 @@
 |  1.3.2 | Dodan dijagram komponenata | Filip Šturlić | 15.1.2025. |
 |  1.4.1 | Dodan dijagram razmještaja | Filip Šturlić | 15.1.2025. |
 |  1.4.2 | Dodan dijagram aktivnosti | Filip Šturlić | 16.1.2025. |
+|  1.5 | Ažurirani dijagrami stanja i aktivnosti | Filip Šturlić | 22.1.2025. |
+|  1.6 | Dodane korištene tehnologije i alati | Filip Šturlić | 22.1.2025. |
+|  1.7 | Dodan zaključak | Filip Šturlić | 22.1.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
