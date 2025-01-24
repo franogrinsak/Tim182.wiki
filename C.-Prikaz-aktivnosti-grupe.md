@@ -1,5 +1,4 @@
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
 1. sastanak
 * Datum: 17. listopada 2024.
@@ -85,3 +84,14 @@ _**Kontinuirano osvježavanje**_
   <img src="https://github.com/user-attachments/assets/16f1a064-d3f6-4671-92e3-518b2d4e4bca">
 </p>
 <p align="center">Slika 12.1: Dijagram pregleda promjena</p>
+
+# Kjučni izazovi i rješenja
+
+## Sinkronizacija članova tima: više timova radi na istoj funkcionalnosti
+* Rješenje: koristi git grane za vrijeme razvoja
+
+## Izlučivanje zahtjeva iz zadatka: manjak preciznog opisa zadatka
+* Rješenje: redovna komunikacija s asistentima
+
+## Izlučivanje zahtjeva iz zadatka: manjak preciznog opisa zadatka
+* Rješenje: redovna komunikacija s asistentima
