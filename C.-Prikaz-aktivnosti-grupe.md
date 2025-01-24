@@ -87,7 +87,7 @@
 
 # Kjučni izazovi i rješenja
 
-## Sinkronizacija članova tima: više timova radi na istoj funkcionalnosti
+## Sinkronizacija članova tima: više članova timova radi na istoj funkcionalnosti
 * Rješenje: koristi git grane za vrijeme razvoja
 
 ## Izlučivanje zahtjeva iz zadatka: manjak preciznog opisa zadatka
