@@ -42,7 +42,7 @@ _**Kontinuirano osvježavanje**_
 * Datum: 16. siječnja 2025.
 * Prisustvovali: L. Matić, F. Ogrinšak, P. Pašić, Š. Filip
 * Teme sastanka:
-> * Prezentaicja alfa inačice
+> * Prezentacija alfa inačice
 > * Podjela zadataka za testiranje i završetak dokumentacije
 # Tablica aktivnosti
 
