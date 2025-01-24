@@ -46,12 +46,12 @@
 # Tablica aktivnosti
 
 * Dokumentacija:
-* Upravljanje projektom - F. Ogrinšak(10h)
-* Opis projektnog zadatka - F. Šturlić(2h)
-* Funkcionalni zahtjevi - F. Ogrinšak(2h), F. Šturlić(2h), L. Matić(2h), L. Matić(2h)
-* Opis pojedinih obrazaca - F. Ogrinšak(2h), F. Šturlić(4h), L. Matić(2h)
-* Dijagram obrazaca - F. Ogrinšak(2h), F. Šturlić(2h)
-* Sekvencijski dijagrami - F. Šturlić(4h)
+* Upravljanje projektom - F. Ogrinšak (10h)
+* Opis projektnog zadatka - F. Šturlić (2h)
+* Funkcionalni zahtjevi - F. Ogrinšak (2h), F. Šturlić (2h), L. Matić (2h), L. Matić (2h)
+* Opis pojedinih obrazaca - F. Ogrinšak(2h), F. Šturlić (4h), L. Matić (2h)
+* Dijagram obrazaca - F. Ogrinšak (2h), F. Šturlić (2h)
+* Sekvencijski dijagrami - F. Šturlić (4h)
 * Opis ostalih zahtjeva - F. Šturlić (1h)
 * Arhitektura i dizajn sustava - F. Šturlić (2h)
 * Baza podataka - F. Ogrinšak (1h)
@@ -62,21 +62,21 @@
 * Korištene tehnologije i alati - F. Šturlić (1h)
 * Ispitivanje programskog rješenja - F. Ogrinšak (5h), P. Pašić (5h)
 * Dijagram razmještaja - F. Šturlić (0.5h)
-* Upute za puštanje u pogon - F. Šutrilić(2h)
+* Upute za puštanje u pogon - F. Šturlić (2h)
 * Dnevnik sastajanja - F. Ogrinšak (0.5h)
 * Zaključak i budući rad - F. Šturlić (1h)
 * Popis literature - F. Šturlić (1h)
 * Izrada prezentacije - F. Šturlić (1h)
 * Izrada aplikacije: 
-* izrada baze podataka - F. Ogrinšak(2h)
+* izrada baze podataka - F. Ogrinšak (2h)
 * Pojedine backend i frontend aktivnosti:
-* spajanje s bazom podataka - L. Matić (2h), P. Pašić(2h)
-* Izrada prijave i registracije - P. Pašić(15h), F. Ogrinšak(10h)
-* Izrada terena - P. Pašić(5h), F. Ogrinšak(5h)
-* Izrada administratorskih funkcionalnosti - L. Matić(8h), F. Ogrinšak(3h)
-* Izrada turnira - L. Matić (20h), F. Ogrinšak(20h)
-* Izrada obavijesti - L. Matić (10h), F. Ogrimšak (5h)
-* Izrada termina - P. Pašić (20h), F. Ogirnšak (15h)
+* spajanje s bazom podataka - L. Matić (2h), P. Pašić (2h)
+* Izrada prijave i registracije - P. Pašić (15h), F. Ogrinšak (10h)
+* Izrada terena - P. Pašić (5h), F. Ogrinšak (5h)
+* Izrada administratorskih funkcionalnosti - L. Matić (8h), F. Ogrinšak (3h)
+* Izrada turnira - L. Matić (20h), F. Ogrinšak (20h)
+* Izrada obavijesti - L. Matić (10h), F. Ogrinšak (5h)
+* Izrada termina - P. Pašić (20h), F. Ogrinšak (15h)
 * Izrada plaćanja - P. Pašić (10h), F. Ogrinšak (5h)
 
 # Dijagram pregleda promjena 
@@ -85,7 +85,7 @@
 </p>
 <p align="center">Slika 12.1: Dijagram pregleda promjena</p>
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
 ## Sinkronizacija članova tima: više članova timova radi na istoj funkcionalnosti
 * Rješenje: koristi git grane za vrijeme razvoja
