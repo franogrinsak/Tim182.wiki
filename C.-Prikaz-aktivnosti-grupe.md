@@ -92,6 +92,3 @@
 
 ## Izlučivanje zahtjeva iz zadatka: manjak preciznog opisa zadatka
 * Rješenje: redovna komunikacija s asistentima
-
-## Izlučivanje zahtjeva iz zadatka: manjak preciznog opisa zadatka
-* Rješenje: redovna komunikacija s asistentima
