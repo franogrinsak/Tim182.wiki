@@ -29,11 +29,6 @@
 |  1.6 | Dodane korištene tehnologije i alati | Filip Šturlić | 22.1.2025. |
 |  1.7 | Dodan zaključak | Filip Šturlić | 22.1.2025. |
 |  1.8 | Dodane upute za puštanje u pogon | Filip Šturlić | 24.1.2025. |
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
+|  1.9 | Dodano ispitivanje komponenti | Patrik Pašić | 24.1.2025. |
+|  1.10 | Dodano ispitivanje sustava | Fran Ogrinšak | 24.1.2025. |
+|  2.0 | Ažuriranje prikaza aktivnosti grupe za kraj 2. revizije | Fran Ogrinšak | 24.1.2025. |
