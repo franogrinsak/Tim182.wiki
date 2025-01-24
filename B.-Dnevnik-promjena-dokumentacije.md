@@ -28,6 +28,7 @@
 |  1.5 | Ažurirani dijagrami stanja i aktivnosti | Filip Šturlić | 22.1.2025. |
 |  1.6 | Dodane korištene tehnologije i alati | Filip Šturlić | 22.1.2025. |
 |  1.7 | Dodan zaključak | Filip Šturlić | 22.1.2025. |
+|  1.8 | Dodane upute za puštanje u pogon | Filip Šturlić | 24.1.2025. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
