@@ -67,6 +67,7 @@ _**Kontinuirano osvježavanje**_
 * Dnevnik sastajanja - F. Ogrinšak (0.5h)
 * Zaključak i budući rad - F. Šturlić (1h)
 * Popis literature - F. Šturlić (1h)
+* Izrada prezentacije - F. Šturlić (1h)
 * Izrada aplikacije: 
 * izrada baze podataka - F. Ogrinšak(2h)
 * Pojedine backend i frontend aktivnosti:
