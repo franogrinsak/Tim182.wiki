@@ -81,10 +81,7 @@ _**Kontinuirano osvježavanje**_
 * Izrada plaćanja - P. Pašić (10h), F. Ogrinšak (5h)
 
 # Dijagram pregleda promjena 
-
-_dio 2. revizije_
-
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/16f1a064-d3f6-4671-92e3-518b2d4e4bca">
+</p>
+<p align="center">Slika 12.1: Dijagram pregleda promjena</p>
